@@ -1,0 +1,21 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Universal E-Invoice & Fapiao Parser Output",
+  "properties": {
+    "invoices": {
+      "type": "string",
+      "title": "Parsed Invoices Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Batch Summary JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    },
+    "excelLedger": {
+      "type": "string",
+      "title": "Excel Ledger (.xlsx, when exportXlsx=true)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/INVOICE_LEDGER.xlsx"
+    }
+  }
+}
