@@ -1,0 +1,39 @@
+{
+  "title": "Universal E-Invoice & Fapiao Parser Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "files": {
+      "title": "Invoice files (URL, Base64, or raw XML)",
+      "type": "array",
+      "description": "List of invoice inputs to parse. Each object accepts either `url` (HTTP/HTTPS link to PDF/OFD/XML), `base64` (+ `fileName`), or raw `xmlText` (+ `fileName`). Leave empty with `demoMode` enabled to run 3 built-in sample invoices (China STA XML, China OFD, EU Peppol UBL 2.1 XML).",
+      "editor": "json",
+      "default": [],
+      "prefill": []
+    },
+    "demoMode": {
+      "title": "Run built-in demo batch (when files is empty)",
+      "type": "boolean",
+      "description": "When enabled and `files` is empty, parses 3 built-in realistic e-invoices (China STA 数电票 XML, China GB/T 33190 OFD, and EU Peppol UBL 2.1 EUR XML) plus 1 duplicate to showcase schema, deduplication, and math validation.",
+      "default": true
+    },
+    "deduplicate": {
+      "title": "Detect duplicate invoices (by number + SHA-256 hash)",
+      "type": "boolean",
+      "description": "Flags duplicate invoice numbers and byte-identical files across the batch to prevent double reimbursement or double booking.",
+      "default": true
+    },
+    "validateMath": {
+      "title": "Audit subtotal + tax == total consistency",
+      "type": "boolean",
+      "description": "Checks arithmetic integrity (`amountExTax + taxAmount == totalAmount` within 0.02 tolerance) and reports discrepancies in `auditIssues`.",
+      "default": true
+    },
+    "exportXlsx": {
+      "title": "Export dual-sheet Excel ledger (.xlsx) to Key-Value Store",
+      "type": "boolean",
+      "description": "Generates a styled dual-sheet `.xlsx` workbook with native `=SUM()` formulas (`INVOICE_LEDGER.xlsx`) stored in the run's Key-Value Store.",
+      "default": false
+    }
+  }
+}

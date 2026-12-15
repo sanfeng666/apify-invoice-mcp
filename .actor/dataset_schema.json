@@ -1,0 +1,42 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Parsed Invoices",
+      "transformation": {
+        "fields": [
+          "fileName",
+          "standard",
+          "invoiceNumber",
+          "issueDate",
+          "currency",
+          "sellerName",
+          "buyerName",
+          "amountExTax",
+          "taxAmount",
+          "totalAmount",
+          "isDuplicate",
+          "mathValid"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "fileName": { "label": "File", "format": "text" },
+          "standard": { "label": "Standard", "format": "text" },
+          "invoiceNumber": { "label": "Invoice #", "format": "text" },
+          "issueDate": { "label": "Date", "format": "text" },
+          "currency": { "label": "Currency", "format": "text" },
+          "sellerName": { "label": "Seller", "format": "text" },
+          "buyerName": { "label": "Buyer", "format": "text" },
+          "amountExTax": { "label": "Net", "format": "number" },
+          "taxAmount": { "label": "Tax", "format": "number" },
+          "totalAmount": { "label": "Total", "format": "number" },
+          "isDuplicate": { "label": "Duplicate", "format": "boolean" },
+          "mathValid": { "label": "Math OK", "format": "boolean" }
+        }
+      }
+    }
+  }
+}

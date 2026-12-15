@@ -1,0 +1,19 @@
+{
+  "pricingPerEvent": {
+    "actor-start": {
+      "eventTitle": "Actor start",
+      "eventDescription": "Flat startup charge per Actor run",
+      "eventPriceUsd": 0.001
+    },
+    "invoice-parsed": {
+      "eventTitle": "Invoice parsed",
+      "eventDescription": "Charged per parsed invoice document (PDF, OFD, UBL/CII XML, or China STA XML)",
+      "eventPriceUsd": 0.005
+    },
+    "xlsx-exported": {
+      "eventTitle": "Excel ledger exported",
+      "eventDescription": "Charged when generating a styled dual-sheet .xlsx workbook in Key-Value Store",
+      "eventPriceUsd": 0.01
+    }
+  }
+}
