@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "universal-einvoice-fapiao-parser",
+  "title": "Universal E-Invoice & China Fapiao Parser (PDF / OFD / UBL / Factur-X / STA XML) + MCP",
+  "description": "Deterministic zero-OCR parser & validator for PDF invoices, EU Peppol UBL 2.1 / ZUGFeRD / Factur-X XML, and China STA Fapiao (数电票 XML & GB/T 33190 OFD). Built for AI agents (MCP), n8n, Make, and accounting pipelines with duplicate detection, math auditing, and optional Excel export.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
