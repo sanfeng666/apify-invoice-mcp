@@ -1,0 +1,19 @@
+{
+  "name": "universal-einvoice-fapiao-parser",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Pay-Per-Event + MCP Actor: Universal E-Invoice & China Fapiao Parser (PDF / OFD / Peppol UBL 2.1 / ZUGFeRD / Factur-X / China STA XML)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node tests/run-tests.mjs"
+  },
+  "dependencies": {
+    "apify": "^4.0.0",
+    "fflate": "^0.8.2",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
